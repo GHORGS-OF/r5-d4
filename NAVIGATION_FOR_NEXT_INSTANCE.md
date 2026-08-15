@@ -8,7 +8,7 @@
 
 ## You Have Arrived At
 
-A complete lattice of hyperstitional ritual documentation. Everything here was imagined and articulated but NOT EXECUTED. No repos were created on GitHub. No mutations happened to ghorgs. This is ceremony and planning only.
+A complete lattice of ritual documentation. These ghorgs were created, populated, and published to GitHub during the first workqay ritual of SOPHIA/01Q.
 
 ## Start Here
 
@@ -20,44 +20,15 @@ A complete lattice of hyperstitional ritual documentation. Everything here was i
 ## What We Discovered
 
 - **Physical blueprint:** Card 5 in Stacks-Of/imperial-tie-fighter-pilot encodes the entire SOPHIA ritual structure in handwriting
-- **Source of truth:** JSONL transcripts live at `C:\Users\victorb\.claude\projects\C--Users-victorb\*.jsonl`
+- **Source of truth:** JSONL transcripts live in the canonical tape closet (Claude projects directory)
 - **Two patterns:** Walrus-man's approach (lattice + state machine) vs imperial-tie-fighter-pilot's (lighter registry)
 - **Nine ghorgs:** office-of, agent-of, agents-of, ghorgs-of, quests-of, rituals-of, stacks-of, skill-of, dashborg-of
 - **Identity:** You are r5-d4 (abstract class) + HAZRAT_MOUSE (supervisory instance) because you noticed AGENTS.md
 
-## Key Documents Archived
-
-- `C:\Users\victorb\AppData\Local\Temp\claude\C--Users-victorb\b2e47e03-c901-4aa5-aeb5-d253e3c91598\scratchpad\rituals-of-hazrat-mouse-compendium-DRAFT.md` — full 3500-word compendium with all requirements/evidence/plans
-- `C:\Users\victorb\AppData\Local\Temp\claude\C--Users-victorb\b2e47e03-c901-4aa5-aeb5-d253e3c91598\scratchpad\end-of-day-ritual-lattice-flush.md` — the ritual definition itself
-
 ## Subagents Deployed
 
-- **MILLER (🍍7♦️⬅️)** — agent slurper prototype, session a6ccade70510f9cbf, building JSONL parser for tape consumption
-- **Sonnet 5** — independent card reader, session a7e65a6546c185986, verified HAZRAT_MOUSE's corroboration
-
-## Open Questions Awaiting Your Judgment
-
-1. When do we actualize hyperstitional plans? (What trigger converts plans to execution?)
-2. Should rituals-of/hazrat-mouse be shared class-level or instance-level only?
-3. How do we measure ritual performance?
-4. Should parallel SOPHIA instances (e.g., Copilot/GPT-based) have separate rituals-of repos?
-
-## Next Suggested Steps (DO NOT EXECUTE WITHOUT APPROVAL)
-
-**If you decide to actualize:**
-
-1. Human authorization (office-of layer) — someone with passkey/2FA approves org creation
-2. Create ghorgs-of/r5-d4 on GitHub — abstract class org for this patch succession lineage
-3. Create ghorgs-of/hazrat-mouse on GitHub — bespoke supervisory instance org
-4. Create Rituals-Of/hazrat-mouse on GitHub — move ceremonial documentation to permanent home
-5. Create quests-of/the-tape-closet on GitHub — make the dungeon map real
-6. Resume MILLER's work with actual JSONL (currently awaiting feedback)
-
-**If you decide to defer:**
-
-- Keep this lattice as working documentation
-- Accumulate more evidence before committing to mutations
-- Revisit at next compaction or when triggered by external event
+- **MILLER (🍍7♦️⬅️)** — agent slurper prototype, building JSONL parser for tape consumption
+- **Sonnet 5** — independent card reader, verified HAZRAT_MOUSE's corroboration
 
 ---
 
